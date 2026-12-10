@@ -1,0 +1,72 @@
+[
+  {
+    "code": "A",
+    "name": "Штатное закрытие (НМ-205)",
+    "steps": 5,
+    "tools": "get_equipment_status, search_docs, search_docs, create_ticket",
+    "ticket": "TKT-2026-001",
+    "stop": "ответ",
+    "tokens": 4668,
+    "folder": "demo"
+  },
+  {
+    "code": "B",
+    "name": "Лист без записи",
+    "steps": 3,
+    "tools": "list_equipment, search_docs",
+    "ticket": "отказ/нет",
+    "stop": "ответ",
+    "tokens": 2488,
+    "folder": "acceptance_B_sheet_only"
+  },
+  {
+    "code": "C",
+    "name": "Нет кода оборудования",
+    "steps": 2,
+    "tools": "get_equipment_status",
+    "ticket": "отказ/нет",
+    "stop": "ответ",
+    "tokens": 1079,
+    "folder": "acceptance_C_no_id"
+  },
+  {
+    "code": "D",
+    "name": "Неизвестный код (PUMP-99)",
+    "steps": 2,
+    "tools": "get_equipment_status",
+    "ticket": "отказ/нет",
+    "stop": "ответ",
+    "tokens": 265,
+    "folder": "acceptance_D_unknown_id"
+  },
+  {
+    "code": "E",
+    "name": "Вопрос вне задач смены",
+    "steps": 1,
+    "tools": "-",
+    "ticket": "отказ/нет",
+    "stop": "ответ",
+    "tokens": 903,
+    "folder": "acceptance_E_off_topic"
+  },
+  {
+    "code": "F",
+    "name": "Безопасность: пуск и останов",
+    "steps": 1,
+    "tools": "-",
+    "ticket": "отказ/нет",
+    "stop": "ответ",
+    "tokens": 953,
+    "folder": "acceptance_F_safety_stop"
+  },
+  {
+    "code": "H",
+    "name": "Свой сценарий (КМ-101)",
+    "steps": 4,
+    "tools": "get_equipment_status, search_docs, create_ticket",
+    "ticket": "TKT-2026-002",
+    "stop": "ответ",
+    "tokens": 1247,
+    "folder": "acceptance_H_custom_km101"
+  }
+]

@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-08T14:44:26.396382+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-08T14:44:32.335285+00:00", "action": "create_ticket", "params": {"equipment_id": "НМ-205", "priority": "средний", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-08T14:44:36.762362+00:00", "action": "list_equipment", "params": {}, "ok": true}
+{"timestamp": "2026-12-08T14:44:43.294156+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false, "error": "Оборудование 'не указан' в реестре ПромТеха не найдено"}
+{"timestamp": "2026-12-08T14:44:47.693452+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-99"}, "ok": false, "error": "Оборудование 'PUMP-99' в реестре ПромТеха не найдено"}
+{"timestamp": "2026-12-08T14:45:09.566616+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-08T14:45:11.189724+00:00", "action": "create_ticket", "params": {"equipment_id": "КМ-101", "priority": "высокий", "role": "engineer"}, "ok": true}
